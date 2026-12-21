@@ -1,0 +1,9 @@
+data/
+results-*/
+.venv/
+__pycache__/
+*.xpt
+*.XPT
+.Rhistory
+.RData
+.DS_Store
