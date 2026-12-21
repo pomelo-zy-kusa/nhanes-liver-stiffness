@@ -1,0 +1,5 @@
+year,age_min,technical,code2,code3,overlap,code2_count_ge10,code3_count_lt10,ratio_missing,ratio_eq30
+2017,18,284,101,183,49,1,14,7,6
+2017,20,279,100,179,48,1,14,7,6
+2021,18,236,44,192,24,0,24,12,5
+2021,20,232,44,188,24,0,24,12,5
